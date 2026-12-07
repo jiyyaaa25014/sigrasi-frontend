@@ -1,0 +1,1564 @@
+{
+    "findings": [
+        {
+            "id": 1,
+            "number": "FND-2026-001",
+            "title": "Contoh temuan terkait penataan peralatan.",
+            "clause": null,
+            "auditDate": "2026-10-01",
+            "description": "Contoh temuan terkait penataan peralatan.",
+            "pic": "PIC Produksi",
+            "dueDate": "2026-10-30",
+            "status": "Open",
+            "standardId": 3,
+            "standard": "ISO45001",
+            "standardName": "ISO 45001:2018",
+            "departmentId": 7,
+            "department": "Produksi",
+            "createdAt": "2026-10-20 09:49:32"
+        },
+        {
+            "id": 2,
+            "number": "FND-2026-002",
+            "title": "Contoh temuan dokumen prosedur belum diperbarui.",
+            "clause": null,
+            "auditDate": "2026-10-03",
+            "description": "Contoh temuan dokumen prosedur belum diperbarui.",
+            "pic": "PIC Sekretariat",
+            "dueDate": "2026-11-05",
+            "status": "Open",
+            "standardId": 1,
+            "standard": "ISO9001",
+            "standardName": "ISO 9001:2015",
+            "departmentId": 8,
+            "department": "Sekretariat Umum",
+            "createdAt": "2026-10-20 09:49:32"
+        },
+        {
+            "id": 3,
+            "number": "FND-2026-003",
+            "title": "Contoh temuan dokumentasi pemilahan sampah.",
+            "clause": null,
+            "auditDate": "2026-10-05",
+            "description": "Contoh temuan dokumentasi pemilahan sampah.",
+            "pic": "PIC Produksi",
+            "dueDate": "2026-10-15",
+            "status": "Closed",
+            "standardId": 2,
+            "standard": "ISO14001",
+            "standardName": "ISO 14001:2015",
+            "departmentId": 7,
+            "department": "Produksi",
+            "createdAt": "2026-10-20 09:49:32"
+        },
+        {
+            "id": 4,
+            "number": "FND-2026-006",
+            "title": "jdksajkds",
+            "clause": "4.1",
+            "auditDate": "2026-10-28",
+            "description": "jdksajkds",
+            "pic": "dhjkad",
+            "dueDate": "2026-10-29",
+            "status": "Open",
+            "standardId": 2,
+            "standard": "ISO14001",
+            "standardName": "ISO 14001:2015",
+            "departmentId": 8,
+            "department": "Sekretariat Umum",
+            "createdAt": "2026-10-28 14:32:02"
+        },
+        {
+            "id": 5,
+            "number": "ISO-20261028-ALIZM",
+            "title": "auditt keuangan",
+            "clause": null,
+            "auditDate": "2026-10-28",
+            "description": "selesai dan butuh perbaikan",
+            "pic": "latifah",
+            "dueDate": null,
+            "status": "Open",
+            "standardId": 5,
+            "standard": "ISO 9001:2015",
+            "standardName": "Sistem Manajemen Mutu",
+            "departmentId": 3,
+            "department": "Keuangan",
+            "createdAt": "2026-10-28 17:01:07"
+        },
+        {
+            "id": 6,
+            "number": "SPI-20261029-RUPHL",
+            "title": "auidt keuangn",
+            "clause": null,
+            "auditDate": "2026-10-29",
+            "description": "addad",
+            "pic": "jiaa",
+            "dueDate": "2026-10-30",
+            "status": "Open",
+            "standardId": 5,
+            "standard": "ISO 9001:2015",
+            "standardName": "Sistem Manajemen Mutu",
+            "departmentId": 1,
+            "department": "Satuan Pengawasan Intern",
+            "createdAt": "2026-10-29 13:05:10"
+        }
+    ],
+    "standards": [
+        {
+            "id": 6,
+            "code": "ISO 37001",
+            "name": "Sistem Manajemen Anti Penyuapan"
+        },
+        {
+            "id": 5,
+            "code": "ISO 9001:2015",
+            "name": "Sistem Manajemen Mutu"
+        },
+        {
+            "id": 2,
+            "code": "ISO14001",
+            "name": "ISO 14001:2015"
+        },
+        {
+            "id": 4,
+            "code": "ISO37001",
+            "name": "ISO 37001:2025"
+        },
+        {
+            "id": 3,
+            "code": "ISO45001",
+            "name": "ISO 45001:2018"
+        },
+        {
+            "id": 1,
+            "code": "ISO9001",
+            "name": "ISO 9001:2015"
+        }
+    ],
+    "departments": [
+        {
+            "id": 2,
+            "code": "FKAP",
+            "name": "FKAP"
+        },
+        {
+            "id": 3,
+            "code": "KEU",
+            "name": "Keuangan"
+        },
+        {
+            "id": 4,
+            "code": "PL",
+            "name": "Pengadaan dan Logistik"
+        },
+        {
+            "id": 6,
+            "code": "PT",
+            "name": "Pengendalian Teknik"
+        },
+        {
+            "id": 7,
+            "code": "PROD",
+            "name": "Produksi"
+        },
+        {
+            "id": 1,
+            "code": "SPI",
+            "name": "Satuan Pengawasan Intern"
+        },
+        {
+            "id": 8,
+            "code": "SEK",
+            "name": "Sekretariat Umum"
+        },
+        {
+            "id": 5,
+            "code": "SDM",
+            "name": "Sumber Daya Manusia"
+        }
+    ],
+    "certificates": [
+        {
+            "id": 1,
+            "title": "Contoh Sertifikat ISO 9001",
+            "number": "DUMMY-ISO-9001",
+            "issuer": "Lembaga Sertifikasi Dummy",
+            "issueDate": "2026-01-01",
+            "expiryDate": "2027-01-01",
+            "description": "Data simulasi, bukan sertifikat resmi",
+            "standard": "ISO9001",
+            "hasFile": false,
+            "file_path": null
+        },
+        {
+            "id": 2,
+            "title": "Sertifikat ISO Contoh 01",
+            "number": "DEMO-ISO-0001",
+            "issuer": "Lembaga Sertifikasi Contoh",
+            "issueDate": "2025-10-27",
+            "expiryDate": "2028-10-27",
+            "description": "Sertifikat contoh untuk demonstrasi SIGRASI.",
+            "standard": "ISO 9001:2015",
+            "hasFile": true,
+            "fileName": "demo-sertifikat-01.pdf",
+            "fileUrl": "/demo-files/certificates/demo-sertifikat-01.pdf"
+        },
+        {
+            "id": 3,
+            "title": "Sertifikat ISO Contoh 02",
+            "number": "DEMO-ISO-0002",
+            "issuer": "Lembaga Sertifikasi Contoh",
+            "issueDate": "2025-10-27",
+            "expiryDate": "2028-10-27",
+            "description": "Sertifikat contoh untuk demonstrasi SIGRASI.",
+            "standard": "ISO 9001:2015",
+            "hasFile": true,
+            "fileName": "demo-sertifikat-02.pdf",
+            "fileUrl": "/demo-files/certificates/demo-sertifikat-02.pdf"
+        },
+        {
+            "id": 4,
+            "title": "Sertifikat ISO Contoh 03",
+            "number": "DEMO-ISO-0003",
+            "issuer": "Lembaga Sertifikasi Contoh",
+            "issueDate": "2025-10-27",
+            "expiryDate": "2028-10-27",
+            "description": "Sertifikat contoh untuk demonstrasi SIGRASI.",
+            "standard": "ISO 9001:2015",
+            "hasFile": true,
+            "fileName": "demo-sertifikat-03.pdf",
+            "fileUrl": "/demo-files/certificates/demo-sertifikat-03.pdf"
+        },
+        {
+            "id": 5,
+            "title": "Sertifikat ISO Contoh 04",
+            "number": "DEMO-ISO-0004",
+            "issuer": "Lembaga Sertifikasi Contoh",
+            "issueDate": "2025-10-27",
+            "expiryDate": "2028-10-27",
+            "description": "Sertifikat contoh untuk demonstrasi SIGRASI.",
+            "standard": "ISO 9001:2015",
+            "hasFile": true,
+            "fileName": "demo-sertifikat-04.pdf",
+            "fileUrl": "/demo-files/certificates/demo-sertifikat-04.pdf"
+        },
+        {
+            "id": 6,
+            "title": "Sertifikat ISO Contoh 05",
+            "number": "DEMO-ISO-0005",
+            "issuer": "Lembaga Sertifikasi Contoh",
+            "issueDate": "2025-10-27",
+            "expiryDate": "2028-10-27",
+            "description": "Sertifikat contoh untuk demonstrasi SIGRASI.",
+            "standard": "ISO 9001:2015",
+            "hasFile": true,
+            "fileName": "demo-sertifikat-05.pdf",
+            "fileUrl": "/demo-files/certificates/demo-sertifikat-05.pdf"
+        },
+        {
+            "id": 7,
+            "title": "Sertifikat ISO Contoh 06",
+            "number": "DEMO-ISO-0006",
+            "issuer": "Lembaga Sertifikasi Contoh",
+            "issueDate": "2025-10-27",
+            "expiryDate": "2028-10-27",
+            "description": "Sertifikat contoh untuk demonstrasi SIGRASI.",
+            "standard": "ISO 9001:2015",
+            "hasFile": true,
+            "fileName": "demo-sertifikat-06.pdf",
+            "fileUrl": "/demo-files/certificates/demo-sertifikat-06.pdf"
+        },
+        {
+            "id": 8,
+            "title": "Sertifikat ISO Contoh 07",
+            "number": "DEMO-ISO-0007",
+            "issuer": "Lembaga Sertifikasi Contoh",
+            "issueDate": "2025-10-27",
+            "expiryDate": "2028-10-27",
+            "description": "Sertifikat contoh untuk demonstrasi SIGRASI.",
+            "standard": "ISO 9001:2015",
+            "hasFile": true,
+            "fileName": "demo-sertifikat-07.pdf",
+            "fileUrl": "/demo-files/certificates/demo-sertifikat-07.pdf"
+        },
+        {
+            "id": 9,
+            "title": "Sertifikat ISO Contoh 08",
+            "number": "DEMO-ISO-0008",
+            "issuer": "Lembaga Sertifikasi Contoh",
+            "issueDate": "2025-10-27",
+            "expiryDate": "2028-10-27",
+            "description": "Sertifikat contoh untuk demonstrasi SIGRASI.",
+            "standard": "ISO 9001:2015",
+            "hasFile": true,
+            "fileName": "demo-sertifikat-08.pdf",
+            "fileUrl": "/demo-files/certificates/demo-sertifikat-08.pdf"
+        },
+        {
+            "id": 10,
+            "title": "Sertifikat ISO Contoh 09",
+            "number": "DEMO-ISO-0009",
+            "issuer": "Lembaga Sertifikasi Contoh",
+            "issueDate": "2025-10-27",
+            "expiryDate": "2028-10-27",
+            "description": "Sertifikat contoh untuk demonstrasi SIGRASI.",
+            "standard": "ISO 9001:2015",
+            "hasFile": true,
+            "fileName": "demo-sertifikat-09.pdf",
+            "fileUrl": "/demo-files/certificates/demo-sertifikat-09.pdf"
+        },
+        {
+            "id": 11,
+            "title": "Sertifikat ISO Contoh 10",
+            "number": "DEMO-ISO-0010",
+            "issuer": "Lembaga Sertifikasi Contoh",
+            "issueDate": "2025-10-27",
+            "expiryDate": "2028-10-27",
+            "description": "Sertifikat contoh untuk demonstrasi SIGRASI.",
+            "standard": "ISO 9001:2015",
+            "hasFile": true,
+            "fileName": "demo-sertifikat-10.pdf",
+            "fileUrl": "/demo-files/certificates/demo-sertifikat-10.pdf"
+        },
+        {
+            "id": 12,
+            "title": "Sertifikat ISO Contoh 11",
+            "number": "DEMO-ISO-0011",
+            "issuer": "Lembaga Sertifikasi Contoh",
+            "issueDate": "2025-10-27",
+            "expiryDate": "2028-10-27",
+            "description": "Sertifikat contoh untuk demonstrasi SIGRASI.",
+            "standard": "ISO 9001:2015",
+            "hasFile": true,
+            "fileName": "demo-sertifikat-11.pdf",
+            "fileUrl": "/demo-files/certificates/demo-sertifikat-11.pdf"
+        },
+        {
+            "id": 13,
+            "title": "Sertifikat ISO Contoh 12",
+            "number": "DEMO-ISO-0012",
+            "issuer": "Lembaga Sertifikasi Contoh",
+            "issueDate": "2025-10-27",
+            "expiryDate": "2028-10-27",
+            "description": "Sertifikat contoh untuk demonstrasi SIGRASI.",
+            "standard": "ISO 9001:2015",
+            "hasFile": true,
+            "fileName": "demo-sertifikat-12.pdf",
+            "fileUrl": "/demo-files/certificates/demo-sertifikat-12.pdf"
+        },
+        {
+            "id": 14,
+            "title": "Sertifikat ISO Contoh 13",
+            "number": "DEMO-ISO-0013",
+            "issuer": "Lembaga Sertifikasi Contoh",
+            "issueDate": "2025-10-27",
+            "expiryDate": "2028-10-27",
+            "description": "Sertifikat contoh untuk demonstrasi SIGRASI.",
+            "standard": "ISO 9001:2015",
+            "hasFile": true,
+            "fileName": "demo-sertifikat-13.pdf",
+            "fileUrl": "/demo-files/certificates/demo-sertifikat-13.pdf"
+        },
+        {
+            "id": 15,
+            "title": "Sertifikat ISO Contoh 14",
+            "number": "DEMO-ISO-0014",
+            "issuer": "Lembaga Sertifikasi Contoh",
+            "issueDate": "2025-10-27",
+            "expiryDate": "2028-10-27",
+            "description": "Sertifikat contoh untuk demonstrasi SIGRASI.",
+            "standard": "ISO 9001:2015",
+            "hasFile": true,
+            "fileName": "demo-sertifikat-14.pdf",
+            "fileUrl": "/demo-files/certificates/demo-sertifikat-14.pdf"
+        },
+        {
+            "id": 16,
+            "title": "Sertifikat ISO Contoh 15",
+            "number": "DEMO-ISO-0015",
+            "issuer": "Lembaga Sertifikasi Contoh",
+            "issueDate": "2025-10-27",
+            "expiryDate": "2028-10-27",
+            "description": "Sertifikat contoh untuk demonstrasi SIGRASI.",
+            "standard": "ISO 9001:2015",
+            "hasFile": true,
+            "fileName": "demo-sertifikat-15.pdf",
+            "fileUrl": "/demo-files/certificates/demo-sertifikat-15.pdf"
+        },
+        {
+            "id": 17,
+            "title": "Sertifikat ISO Contoh 16",
+            "number": "DEMO-ISO-0016",
+            "issuer": "Lembaga Sertifikasi Contoh",
+            "issueDate": "2025-10-27",
+            "expiryDate": "2028-10-27",
+            "description": "Sertifikat contoh untuk demonstrasi SIGRASI.",
+            "standard": "ISO 9001:2015",
+            "hasFile": true,
+            "fileName": "demo-sertifikat-16.pdf",
+            "fileUrl": "/demo-files/certificates/demo-sertifikat-16.pdf"
+        },
+        {
+            "id": 18,
+            "title": "Sertifikat ISO Contoh 17",
+            "number": "DEMO-ISO-0017",
+            "issuer": "Lembaga Sertifikasi Contoh",
+            "issueDate": "2025-10-27",
+            "expiryDate": "2028-10-27",
+            "description": "Sertifikat contoh untuk demonstrasi SIGRASI.",
+            "standard": "ISO 9001:2015",
+            "hasFile": true,
+            "fileName": "demo-sertifikat-17.pdf",
+            "fileUrl": "/demo-files/certificates/demo-sertifikat-17.pdf"
+        },
+        {
+            "id": 19,
+            "title": "Sertifikat ISO Contoh 18",
+            "number": "DEMO-ISO-0018",
+            "issuer": "Lembaga Sertifikasi Contoh",
+            "issueDate": "2025-10-27",
+            "expiryDate": "2028-10-27",
+            "description": "Sertifikat contoh untuk demonstrasi SIGRASI.",
+            "standard": "ISO 9001:2015",
+            "hasFile": true,
+            "fileName": "demo-sertifikat-18.pdf",
+            "fileUrl": "/demo-files/certificates/demo-sertifikat-18.pdf"
+        },
+        {
+            "id": 20,
+            "title": "Sertifikat ISO Contoh 19",
+            "number": "DEMO-ISO-0019",
+            "issuer": "Lembaga Sertifikasi Contoh",
+            "issueDate": "2025-10-27",
+            "expiryDate": "2028-10-27",
+            "description": "Sertifikat contoh untuk demonstrasi SIGRASI.",
+            "standard": "ISO 9001:2015",
+            "hasFile": true,
+            "fileName": "demo-sertifikat-19.pdf",
+            "fileUrl": "/demo-files/certificates/demo-sertifikat-19.pdf"
+        },
+        {
+            "id": 21,
+            "title": "Sertifikat ISO Contoh 20",
+            "number": "DEMO-ISO-0020",
+            "issuer": "Lembaga Sertifikasi Contoh",
+            "issueDate": "2025-10-27",
+            "expiryDate": "2028-10-27",
+            "description": "Sertifikat contoh untuk demonstrasi SIGRASI.",
+            "standard": "ISO 9001:2015",
+            "hasFile": true,
+            "fileName": "demo-sertifikat-20.pdf",
+            "fileUrl": "/demo-files/certificates/demo-sertifikat-20.pdf"
+        }
+    ],
+    "archives": [
+        {
+            "id": 24,
+            "clause": "4.1",
+            "title": "Memahami organisasi dan konteksnya",
+            "clauseTitle": "Memahami organisasi dan konteksnya",
+            "document_name": null,
+            "availability": "Ada",
+            "note": "Contoh dokumen untuk demonstrasi folder arsip klausul.",
+            "standard": "ISO 37001",
+            "department": "Produksi",
+            "pic": "Tim ISO",
+            "hasFile": true,
+            "fileName": "demo-klausul-4-1.pdf",
+            "fileUrl": "/demo-files/archives/demo-klausul-4-1.pdf"
+        },
+        {
+            "id": 25,
+            "clause": "4.2",
+            "title": "Memahami kebutuhan dan harapan dari pihak berkepentingan",
+            "clauseTitle": "Memahami kebutuhan dan harapan dari pihak berkepentingan",
+            "document_name": null,
+            "availability": "Ada",
+            "note": "Contoh dokumen untuk demonstrasi folder arsip klausul.",
+            "standard": "ISO 37001",
+            "department": "Produksi",
+            "pic": "Tim ISO",
+            "hasFile": true,
+            "fileName": "demo-klausul-4-2.pdf",
+            "fileUrl": "/demo-files/archives/demo-klausul-4-2.pdf"
+        },
+        {
+            "id": 26,
+            "clause": "4.3",
+            "title": "Menentukan ruang lingkup sistem manajemen antipenyuapan",
+            "clauseTitle": "Menentukan ruang lingkup sistem manajemen antipenyuapan",
+            "document_name": null,
+            "availability": "Ada",
+            "note": "Contoh dokumen untuk demonstrasi folder arsip klausul.",
+            "standard": "ISO 37001",
+            "department": "Produksi",
+            "pic": "Tim ISO",
+            "hasFile": true,
+            "fileName": "demo-klausul-4-3.pdf",
+            "fileUrl": "/demo-files/archives/demo-klausul-4-3.pdf"
+        },
+        {
+            "id": 27,
+            "clause": "4.4",
+            "title": "Sistem manajemen antipenyuapan",
+            "clauseTitle": "Sistem manajemen antipenyuapan",
+            "document_name": null,
+            "availability": "Ada",
+            "note": "Contoh dokumen untuk demonstrasi folder arsip klausul.",
+            "standard": "ISO 37001",
+            "department": "Produksi",
+            "pic": "Tim ISO",
+            "hasFile": true,
+            "fileName": "demo-klausul-4-4.pdf",
+            "fileUrl": "/demo-files/archives/demo-klausul-4-4.pdf"
+        },
+        {
+            "id": 28,
+            "clause": "4.5",
+            "title": "Penilaian risiko penyuapan",
+            "clauseTitle": "Penilaian risiko penyuapan",
+            "document_name": null,
+            "availability": "Ada",
+            "note": "Contoh dokumen untuk demonstrasi folder arsip klausul.",
+            "standard": "ISO 37001",
+            "department": "Produksi",
+            "pic": "Tim ISO",
+            "hasFile": true,
+            "fileName": "demo-klausul-4-5.pdf",
+            "fileUrl": "/demo-files/archives/demo-klausul-4-5.pdf"
+        },
+        {
+            "id": 29,
+            "clause": "5.1",
+            "title": "Kepemimpinan dan komitmen",
+            "clauseTitle": "Kepemimpinan dan komitmen",
+            "document_name": null,
+            "availability": "Ada",
+            "note": "Contoh dokumen untuk demonstrasi folder arsip klausul.",
+            "standard": "ISO 37001",
+            "department": "Produksi",
+            "pic": "Tim ISO",
+            "hasFile": true,
+            "fileName": "demo-klausul-5-1.pdf",
+            "fileUrl": "/demo-files/archives/demo-klausul-5-1.pdf"
+        },
+        {
+            "id": 30,
+            "clause": "5.1.1",
+            "title": "Dewan Governansi",
+            "clauseTitle": "Dewan Governansi",
+            "document_name": null,
+            "availability": "Ada",
+            "note": "Contoh dokumen untuk demonstrasi folder arsip klausul.",
+            "standard": "ISO 37001",
+            "department": "Produksi",
+            "pic": "Tim ISO",
+            "hasFile": true,
+            "fileName": "demo-klausul-5-1-1.pdf",
+            "fileUrl": "/demo-files/archives/demo-klausul-5-1-1.pdf"
+        },
+        {
+            "id": 31,
+            "clause": "5.1.2",
+            "title": "Manajemen Puncak",
+            "clauseTitle": "Manajemen Puncak",
+            "document_name": null,
+            "availability": "Ada",
+            "note": "Contoh dokumen untuk demonstrasi folder arsip klausul.",
+            "standard": "ISO 37001",
+            "department": "Produksi",
+            "pic": "Tim ISO",
+            "hasFile": true,
+            "fileName": "demo-klausul-5-1-2.pdf",
+            "fileUrl": "/demo-files/archives/demo-klausul-5-1-2.pdf"
+        },
+        {
+            "id": 32,
+            "clause": "5.1.3",
+            "title": "Budaya Antipenyuapan",
+            "clauseTitle": "Budaya Antipenyuapan",
+            "document_name": null,
+            "availability": "Ada",
+            "note": "Contoh dokumen untuk demonstrasi folder arsip klausul.",
+            "standard": "ISO 37001",
+            "department": "Produksi",
+            "pic": "Tim ISO",
+            "hasFile": true,
+            "fileName": "demo-klausul-5-1-3.pdf",
+            "fileUrl": "/demo-files/archives/demo-klausul-5-1-3.pdf"
+        },
+        {
+            "id": 33,
+            "clause": "5.2",
+            "title": "Kebijakan antipenyuapan",
+            "clauseTitle": "Kebijakan antipenyuapan",
+            "document_name": null,
+            "availability": "Ada",
+            "note": "Contoh dokumen untuk demonstrasi folder arsip klausul.",
+            "standard": "ISO 37001",
+            "department": "Produksi",
+            "pic": "Tim ISO",
+            "hasFile": true,
+            "fileName": "demo-klausul-5-2.pdf",
+            "fileUrl": "/demo-files/archives/demo-klausul-5-2.pdf"
+        },
+        {
+            "id": 34,
+            "clause": "5.3",
+            "title": "Peran, tanggung jawab, dan wewenang",
+            "clauseTitle": "Peran, tanggung jawab, dan wewenang",
+            "document_name": null,
+            "availability": "Ada",
+            "note": "Contoh dokumen untuk demonstrasi folder arsip klausul.",
+            "standard": "ISO 37001",
+            "department": "Produksi",
+            "pic": "Tim ISO",
+            "hasFile": true,
+            "fileName": "demo-klausul-5-3.pdf",
+            "fileUrl": "/demo-files/archives/demo-klausul-5-3.pdf"
+        },
+        {
+            "id": 35,
+            "clause": "5.3.1",
+            "title": "Tanggung Jawab dan Wewenang",
+            "clauseTitle": "Tanggung Jawab dan Wewenang",
+            "document_name": null,
+            "availability": "Ada",
+            "note": "Contoh dokumen untuk demonstrasi folder arsip klausul.",
+            "standard": "ISO 37001",
+            "department": "Produksi",
+            "pic": "Tim ISO",
+            "hasFile": true,
+            "fileName": "demo-klausul-5-3-1.pdf",
+            "fileUrl": "/demo-files/archives/demo-klausul-5-3-1.pdf"
+        },
+        {
+            "id": 36,
+            "clause": "5.3.2",
+            "title": "Fungsi Antipenyuapan",
+            "clauseTitle": "Fungsi Antipenyuapan",
+            "document_name": null,
+            "availability": "Ada",
+            "note": "Contoh dokumen untuk demonstrasi folder arsip klausul.",
+            "standard": "ISO 37001",
+            "department": "Produksi",
+            "pic": "Tim ISO",
+            "hasFile": true,
+            "fileName": "demo-klausul-5-3-2.pdf",
+            "fileUrl": "/demo-files/archives/demo-klausul-5-3-2.pdf"
+        },
+        {
+            "id": 37,
+            "clause": "5.3.3",
+            "title": "Pendelegasian Wewenang",
+            "clauseTitle": "Pendelegasian Wewenang",
+            "document_name": null,
+            "availability": "Ada",
+            "note": "Contoh dokumen untuk demonstrasi folder arsip klausul.",
+            "standard": "ISO 37001",
+            "department": "Produksi",
+            "pic": "Tim ISO",
+            "hasFile": true,
+            "fileName": "demo-klausul-5-3-3.pdf",
+            "fileUrl": "/demo-files/archives/demo-klausul-5-3-3.pdf"
+        },
+        {
+            "id": 38,
+            "clause": "6.1",
+            "title": "Tindakan yang ditujukan pada risiko dan peluang",
+            "clauseTitle": "Tindakan yang ditujukan pada risiko dan peluang",
+            "document_name": null,
+            "availability": "Ada",
+            "note": "Contoh dokumen untuk demonstrasi folder arsip klausul.",
+            "standard": "ISO 37001",
+            "department": "Produksi",
+            "pic": "Tim ISO",
+            "hasFile": true,
+            "fileName": "demo-klausul-6-1.pdf",
+            "fileUrl": "/demo-files/archives/demo-klausul-6-1.pdf"
+        },
+        {
+            "id": 39,
+            "clause": "6.2",
+            "title": "Sasaran antipenyuapan dan perencanaan untuk mencapainya",
+            "clauseTitle": "Sasaran antipenyuapan dan perencanaan untuk mencapainya",
+            "document_name": null,
+            "availability": "Ada",
+            "note": "Contoh dokumen untuk demonstrasi folder arsip klausul.",
+            "standard": "ISO 37001",
+            "department": "Produksi",
+            "pic": "Tim ISO",
+            "hasFile": true,
+            "fileName": "demo-klausul-6-2.pdf",
+            "fileUrl": "/demo-files/archives/demo-klausul-6-2.pdf"
+        },
+        {
+            "id": 1,
+            "clause": "4.1",
+            "title": "Konteks Organisasi.pdf",
+            "clauseTitle": "Memahami organisasi dan konteksnya",
+            "document_name": "Konteks Organisasi.pdf",
+            "availability": "Ada",
+            "note": "Contoh data arsip klausul 4.1",
+            "standard": "ISO37001",
+            "department": "Sekretariat Umum",
+            "pic": "PIC Sekretariat",
+            "hasFile": false,
+            "file_path": null
+        },
+        {
+            "id": 2,
+            "clause": "4.2",
+            "title": "Daftar Pihak Berkepentingan.xlsx",
+            "clauseTitle": "Memahami kebutuhan dan harapan pihak berkepentingan",
+            "document_name": "Daftar Pihak Berkepentingan.xlsx",
+            "availability": "Dalam Proses",
+            "note": "Contoh data arsip klausul 4.2",
+            "standard": "ISO37001",
+            "department": "Sumber Daya Manusia",
+            "pic": "PIC SDM",
+            "hasFile": false,
+            "file_path": null
+        },
+        {
+            "id": 3,
+            "clause": "4.3",
+            "title": "Menentukan ruang lingkup sistem manajemen antipenyuapan",
+            "clauseTitle": "Menentukan ruang lingkup sistem manajemen antipenyuapan",
+            "document_name": null,
+            "availability": "Belum Ada",
+            "note": "Contoh klausul yang belum memiliki dokumen",
+            "standard": "ISO37001",
+            "department": "Satuan Pengawasan Intern",
+            "pic": "PIC SPI",
+            "hasFile": false,
+            "file_path": null
+        }
+    ],
+    "followups": [
+        {
+            "id": 2,
+            "findingId": 2,
+            "document": "laporan audit",
+            "revision": 1,
+            "uploadedAt": "2026-10-27 15:13:29",
+            "status": "Diterima",
+            "note": null,
+            "uploader": "tiara",
+            "findingNumber": "FND-2026-002",
+            "findingTitle": "Contoh temuan dokumen prosedur belum diperbarui.",
+            "department": "Sekretariat Umum"
+        },
+        {
+            "id": 3,
+            "findingId": 2,
+            "document": "demo-klausul-4-4.pdf",
+            "revision": 2,
+            "uploadedAt": "2026-10-27 16:41:13",
+            "status": "Diterima",
+            "note": null,
+            "uploader": "tiara",
+            "findingNumber": "FND-2026-002",
+            "findingTitle": "Contoh temuan dokumen prosedur belum diperbarui.",
+            "department": "Sekretariat Umum"
+        },
+        {
+            "id": 4,
+            "findingId": 2,
+            "document": "demo-klausul-4-4.pdf",
+            "revision": 3,
+            "uploadedAt": "2026-10-27 16:42:03",
+            "status": "Ditolak",
+            "note": "kurang bagian 1.1 dibenarkan kembali",
+            "uploader": "tiara",
+            "findingNumber": "FND-2026-002",
+            "findingTitle": "Contoh temuan dokumen prosedur belum diperbarui.",
+            "department": "Sekretariat Umum"
+        },
+        {
+            "id": 5,
+            "findingId": 2,
+            "document": "demo-sertifikat-06.pdf",
+            "revision": 4,
+            "uploadedAt": "2026-10-28 14:28:42",
+            "status": "Diterima",
+            "note": null,
+            "uploader": "tiara",
+            "findingNumber": "FND-2026-002",
+            "findingTitle": "Contoh temuan dokumen prosedur belum diperbarui.",
+            "department": "Sekretariat Umum"
+        },
+        {
+            "id": 6,
+            "findingId": 5,
+            "document": "Hasil Audit internal SPI ISO.pdf",
+            "revision": 1,
+            "uploadedAt": "2026-10-28 17:01:07",
+            "status": "Menunggu Verifikasi",
+            "note": null,
+            "uploader": "fauzia",
+            "findingNumber": "ISO-20261028-ALIZM",
+            "findingTitle": "auditt keuangan",
+            "department": "Keuangan"
+        }
+    ],
+    "users": [
+        {
+            "id": 1,
+            "name": "Admin Tim SPI",
+            "username": "adminspi",
+            "email": "adminspi@sigrasi.local",
+            "role": "spi",
+            "departmentId": 1,
+            "department": "Satuan Pengawasan Intern",
+            "active": true
+        },
+        {
+            "id": 2,
+            "name": "User Tim ISO",
+            "username": "timiso",
+            "email": "timiso@sigrasi.local",
+            "role": "iso",
+            "departmentId": 7,
+            "department": "Produksi",
+            "active": true
+        },
+        {
+            "id": 4,
+            "name": "latifah fauzia",
+            "username": "jiyaa",
+            "email": "latifahfauzia@gmail.com",
+            "role": "iso",
+            "departmentId": 1,
+            "department": "Satuan Pengawasan Intern",
+            "active": true
+        },
+        {
+            "id": 5,
+            "name": "latifahfauzia",
+            "username": "jeya",
+            "email": "latifah@gmail.com",
+            "role": "iso",
+            "departmentId": 1,
+            "department": "Satuan Pengawasan Intern",
+            "active": true
+        },
+        {
+            "id": 6,
+            "name": "tiara",
+            "username": "tia",
+            "email": "tiara@gmail.com",
+            "role": "iso",
+            "departmentId": 8,
+            "department": "Sekretariat Umum",
+            "active": true
+        },
+        {
+            "id": 13,
+            "name": "fauzia",
+            "username": "latifah",
+            "email": "fauzia@gmail.com",
+            "role": "iso",
+            "departmentId": 3,
+            "department": "Keuangan",
+            "active": true
+        }
+    ],
+    "notifications": [
+        {
+            "id": 21,
+            "userId": 1,
+            "title": "Dokumen tindak lanjut baru",
+            "detail": "Dokumen Hasil Audit internal SPI ISO.pdf menunggu verifikasi.",
+            "date": "2026-10-28 17:01:07",
+            "read": false
+        },
+        {
+            "id": 20,
+            "userId": 1,
+            "title": "Akun Tim ISO baru terdaftar",
+            "detail": "Akun latifah telah terdaftar pada unit 3.",
+            "date": "2026-10-28 16:52:06",
+            "read": false
+        },
+        {
+            "id": 19,
+            "userId": 6,
+            "title": "Deadline temuan mendekat",
+            "detail": "Temuan FND-2026-006 memiliki deadline 2026-10-29.",
+            "date": "2026-10-28 14:33:00",
+            "read": false
+        },
+        {
+            "id": 18,
+            "userId": 1,
+            "title": "Deadline temuan mendekat",
+            "detail": "Temuan FND-2026-006 memiliki deadline 2026-10-29.",
+            "date": "2026-10-28 14:33:00",
+            "read": false
+        },
+        {
+            "id": 17,
+            "userId": 6,
+            "title": "Dokumen Diterima",
+            "detail": "Dokumen tindak lanjut Anda Diterima. ",
+            "date": "2026-10-28 14:29:34",
+            "read": false
+        },
+        {
+            "id": 16,
+            "userId": 1,
+            "title": "Dokumen tindak lanjut baru",
+            "detail": "Dokumen demo-sertifikat-06.pdf menunggu verifikasi.",
+            "date": "2026-10-28 14:28:42",
+            "read": false
+        },
+        {
+            "id": 15,
+            "userId": 6,
+            "title": "Dokumen Diterima",
+            "detail": "Dokumen tindak lanjut Anda Diterima. ",
+            "date": "2026-10-27 16:43:11",
+            "read": true
+        },
+        {
+            "id": 14,
+            "userId": 6,
+            "title": "Dokumen Ditolak",
+            "detail": "Dokumen tindak lanjut Anda Ditolak. kurang bagian 1.1 dibenarkan kembali",
+            "date": "2026-10-27 16:43:08",
+            "read": true
+        },
+        {
+            "id": 13,
+            "userId": 1,
+            "title": "Dokumen tindak lanjut baru",
+            "detail": "Dokumen demo-klausul-4-4.pdf menunggu verifikasi.",
+            "date": "2026-10-27 16:42:03",
+            "read": false
+        },
+        {
+            "id": 12,
+            "userId": 1,
+            "title": "Dokumen tindak lanjut baru",
+            "detail": "Dokumen demo-klausul-4-4.pdf menunggu verifikasi.",
+            "date": "2026-10-27 16:41:13",
+            "read": false
+        },
+        {
+            "id": 11,
+            "userId": 6,
+            "title": "Dokumen Diterima",
+            "detail": "Dokumen tindak lanjut Anda Diterima. ",
+            "date": "2026-10-27 16:22:17",
+            "read": true
+        },
+        {
+            "id": 10,
+            "userId": 1,
+            "title": "Contoh Sertifikat ISO 9001",
+            "detail": "Sertifikat Contoh Sertifikat ISO 9001 akan kedaluwarsa pada 2027-01-01.",
+            "date": "2026-10-27 15:51:35",
+            "read": false
+        },
+        {
+            "id": 9,
+            "userId": 2,
+            "title": "Deadline temuan mendekat",
+            "detail": "Temuan FND-2026-001 memiliki deadline 2026-10-30.",
+            "date": "2026-10-27 15:51:35",
+            "read": false
+        },
+        {
+            "id": 8,
+            "userId": 1,
+            "title": "Deadline temuan mendekat",
+            "detail": "Temuan FND-2026-001 memiliki deadline 2026-10-30.",
+            "date": "2026-10-27 15:51:35",
+            "read": false
+        },
+        {
+            "id": 7,
+            "userId": 1,
+            "title": "Dokumen tindak lanjut baru",
+            "detail": "Dokumen laporan audit menunggu verifikasi.",
+            "date": "2026-10-27 15:13:29",
+            "read": false
+        },
+        {
+            "id": 6,
+            "userId": 1,
+            "title": "Akun Tim ISO baru terdaftar",
+            "detail": "Akun tia telah terdaftar pada unit 8.",
+            "date": "2026-10-27 15:11:36",
+            "read": false
+        },
+        {
+            "id": 5,
+            "userId": 1,
+            "title": "Akun Tim ISO baru terdaftar",
+            "detail": "Akun jeya telah terdaftar pada unit 1.",
+            "date": "2026-10-27 15:09:19",
+            "read": false
+        },
+        {
+            "id": 4,
+            "userId": 1,
+            "title": "Akun Tim ISO baru terdaftar",
+            "detail": "Akun jiyaa telah terdaftar pada unit 1.",
+            "date": "2026-10-23 11:27:06",
+            "read": false
+        }
+    ],
+    "activities": [
+        {
+            "id": 64,
+            "userId": 5,
+            "user": "latifahfauzia",
+            "action": "login",
+            "object": "user",
+            "detail": "Pengguna berhasil login",
+            "date": "2026-10-30 15:49:39"
+        },
+        {
+            "id": 63,
+            "userId": 5,
+            "user": "latifahfauzia",
+            "action": "create",
+            "object": "finding",
+            "detail": "Membuat temuan SPI-20261029-RUPHL",
+            "date": "2026-10-29 13:05:10"
+        },
+        {
+            "id": 62,
+            "userId": 5,
+            "user": "latifahfauzia",
+            "action": "login",
+            "object": "user",
+            "detail": "Pengguna berhasil login",
+            "date": "2026-10-29 12:54:13"
+        },
+        {
+            "id": 61,
+            "userId": 6,
+            "user": "tiara",
+            "action": "logout",
+            "object": "user",
+            "detail": "Pengguna logout",
+            "date": "2026-10-29 12:28:37"
+        },
+        {
+            "id": 60,
+            "userId": 6,
+            "user": "tiara",
+            "action": "login",
+            "object": "user",
+            "detail": "Pengguna berhasil login",
+            "date": "2026-10-29 12:28:24"
+        },
+        {
+            "id": 59,
+            "userId": 5,
+            "user": "latifahfauzia",
+            "action": "logout",
+            "object": "user",
+            "detail": "Pengguna logout",
+            "date": "2026-10-29 12:28:11"
+        },
+        {
+            "id": 58,
+            "userId": 5,
+            "user": "latifahfauzia",
+            "action": "login",
+            "object": "user",
+            "detail": "Pengguna berhasil login",
+            "date": "2026-10-29 12:26:44"
+        },
+        {
+            "id": 57,
+            "userId": 5,
+            "user": "latifahfauzia",
+            "action": "logout",
+            "object": "user",
+            "detail": "Pengguna logout",
+            "date": "2026-10-29 12:26:33"
+        },
+        {
+            "id": 56,
+            "userId": 5,
+            "user": "latifahfauzia",
+            "action": "login",
+            "object": "user",
+            "detail": "Pengguna berhasil login",
+            "date": "2026-10-29 12:15:02"
+        },
+        {
+            "id": 55,
+            "userId": 13,
+            "user": "fauzia",
+            "action": "upload",
+            "object": "followup_document",
+            "detail": "Unggah revisi 1 untuk Hasil Audit internal SPI ISO.pdf",
+            "date": "2026-10-28 17:01:07"
+        },
+        {
+            "id": 54,
+            "userId": 13,
+            "user": "fauzia",
+            "action": "create",
+            "object": "finding",
+            "detail": "Membuat temuan ISO-20261028-ALIZM dari unggah tindak lanjut",
+            "date": "2026-10-28 17:01:07"
+        },
+        {
+            "id": 53,
+            "userId": 13,
+            "user": "fauzia",
+            "action": "login",
+            "object": "user",
+            "detail": "Pengguna berhasil login",
+            "date": "2026-10-28 16:52:19"
+        },
+        {
+            "id": 52,
+            "userId": 13,
+            "user": "fauzia",
+            "action": "register",
+            "object": "user",
+            "detail": "Pendaftaran akun Tim ISO baru",
+            "date": "2026-10-28 16:52:06"
+        },
+        {
+            "id": 51,
+            "userId": 6,
+            "user": "tiara",
+            "action": "logout",
+            "object": "user",
+            "detail": "Pengguna logout",
+            "date": "2026-10-28 16:51:00"
+        },
+        {
+            "id": 50,
+            "userId": 6,
+            "user": "tiara",
+            "action": "login",
+            "object": "user",
+            "detail": "Pengguna berhasil login",
+            "date": "2026-10-28 15:57:04"
+        },
+        {
+            "id": 49,
+            "userId": 5,
+            "user": "latifahfauzia",
+            "action": "logout",
+            "object": "user",
+            "detail": "Pengguna logout",
+            "date": "2026-10-28 15:56:52"
+        },
+        {
+            "id": 48,
+            "userId": 5,
+            "user": "latifahfauzia",
+            "action": "login",
+            "object": "user",
+            "detail": "Pengguna berhasil login",
+            "date": "2026-10-28 15:39:10"
+        },
+        {
+            "id": 47,
+            "userId": 5,
+            "user": "latifahfauzia",
+            "action": "logout",
+            "object": "user",
+            "detail": "Pengguna logout",
+            "date": "2026-10-28 15:32:35"
+        },
+        {
+            "id": 46,
+            "userId": 5,
+            "user": "latifahfauzia",
+            "action": "login",
+            "object": "user",
+            "detail": "Pengguna berhasil login",
+            "date": "2026-10-28 15:31:17"
+        },
+        {
+            "id": 45,
+            "userId": 5,
+            "user": "latifahfauzia",
+            "action": "logout",
+            "object": "user",
+            "detail": "Pengguna logout",
+            "date": "2026-10-28 14:59:14"
+        },
+        {
+            "id": 44,
+            "userId": 5,
+            "user": "latifahfauzia",
+            "action": "login",
+            "object": "user",
+            "detail": "Pengguna berhasil login",
+            "date": "2026-10-28 14:38:39"
+        },
+        {
+            "id": 43,
+            "userId": 6,
+            "user": "tiara",
+            "action": "logout",
+            "object": "user",
+            "detail": "Pengguna logout",
+            "date": "2026-10-28 14:38:13"
+        },
+        {
+            "id": 42,
+            "userId": 6,
+            "user": "tiara",
+            "action": "login",
+            "object": "user",
+            "detail": "Pengguna berhasil login",
+            "date": "2026-10-28 14:32:55"
+        },
+        {
+            "id": 41,
+            "userId": 5,
+            "user": "latifahfauzia",
+            "action": "logout",
+            "object": "user",
+            "detail": "Pengguna logout",
+            "date": "2026-10-28 14:32:43"
+        },
+        {
+            "id": 40,
+            "userId": 5,
+            "user": "latifahfauzia",
+            "action": "create",
+            "object": "finding",
+            "detail": "Membuat temuan FND-2026-006",
+            "date": "2026-10-28 14:32:02"
+        },
+        {
+            "id": 39,
+            "userId": 5,
+            "user": "latifahfauzia",
+            "action": "diterima",
+            "object": "followup_document",
+            "detail": "Verifikasi Diterima; status temuan menjadi Open",
+            "date": "2026-10-28 14:29:34"
+        },
+        {
+            "id": 38,
+            "userId": 5,
+            "user": "latifahfauzia",
+            "action": "login",
+            "object": "user",
+            "detail": "Pengguna berhasil login",
+            "date": "2026-10-28 14:29:26"
+        },
+        {
+            "id": 37,
+            "userId": 6,
+            "user": "tiara",
+            "action": "logout",
+            "object": "user",
+            "detail": "Pengguna logout",
+            "date": "2026-10-28 14:29:15"
+        },
+        {
+            "id": 36,
+            "userId": 6,
+            "user": "tiara",
+            "action": "revision",
+            "object": "followup_document",
+            "detail": "Unggah revisi 4 untuk demo-sertifikat-06.pdf",
+            "date": "2026-10-28 14:28:42"
+        },
+        {
+            "id": 35,
+            "userId": 6,
+            "user": "tiara",
+            "action": "login",
+            "object": "user",
+            "detail": "Pengguna berhasil login",
+            "date": "2026-10-28 14:28:07"
+        },
+        {
+            "id": 34,
+            "userId": 5,
+            "user": "latifahfauzia",
+            "action": "logout",
+            "object": "user",
+            "detail": "Pengguna logout",
+            "date": "2026-10-28 14:26:01"
+        },
+        {
+            "id": 33,
+            "userId": 5,
+            "user": "latifahfauzia",
+            "action": "login",
+            "object": "user",
+            "detail": "Pengguna berhasil login",
+            "date": "2026-10-28 14:18:33"
+        },
+        {
+            "id": 32,
+            "userId": 6,
+            "user": "tiara",
+            "action": "logout",
+            "object": "user",
+            "detail": "Pengguna logout",
+            "date": "2026-10-28 14:18:14"
+        },
+        {
+            "id": 31,
+            "userId": 6,
+            "user": "tiara",
+            "action": "login",
+            "object": "user",
+            "detail": "Pengguna berhasil login",
+            "date": "2026-10-28 13:45:41"
+        },
+        {
+            "id": 30,
+            "userId": 5,
+            "user": "latifahfauzia",
+            "action": "login",
+            "object": "user",
+            "detail": "Pengguna berhasil login",
+            "date": "2026-10-27 16:50:58"
+        },
+        {
+            "id": 29,
+            "userId": 5,
+            "user": "latifahfauzia",
+            "action": "logout",
+            "object": "user",
+            "detail": "Pengguna logout",
+            "date": "2026-10-27 16:50:23"
+        },
+        {
+            "id": 28,
+            "userId": 5,
+            "user": "latifahfauzia",
+            "action": "diterima",
+            "object": "followup_document",
+            "detail": "Verifikasi Diterima",
+            "date": "2026-10-27 16:43:12"
+        },
+        {
+            "id": 27,
+            "userId": 5,
+            "user": "latifahfauzia",
+            "action": "ditolak",
+            "object": "followup_document",
+            "detail": "Verifikasi Ditolak",
+            "date": "2026-10-27 16:43:08"
+        },
+        {
+            "id": 26,
+            "userId": 5,
+            "user": "latifahfauzia",
+            "action": "login",
+            "object": "user",
+            "detail": "Pengguna berhasil login",
+            "date": "2026-10-27 16:42:33"
+        },
+        {
+            "id": 25,
+            "userId": 6,
+            "user": "tiara",
+            "action": "logout",
+            "object": "user",
+            "detail": "Pengguna logout",
+            "date": "2026-10-27 16:42:13"
+        },
+        {
+            "id": 24,
+            "userId": 6,
+            "user": "tiara",
+            "action": "revision",
+            "object": "followup_document",
+            "detail": "Unggah revisi 3 untuk demo-klausul-4-4.pdf",
+            "date": "2026-10-27 16:42:03"
+        },
+        {
+            "id": 23,
+            "userId": 6,
+            "user": "tiara",
+            "action": "revision",
+            "object": "followup_document",
+            "detail": "Unggah revisi 2 untuk demo-klausul-4-4.pdf",
+            "date": "2026-10-27 16:41:13"
+        },
+        {
+            "id": 22,
+            "userId": 6,
+            "user": "tiara",
+            "action": "login",
+            "object": "user",
+            "detail": "Pengguna berhasil login",
+            "date": "2026-10-27 16:24:51"
+        },
+        {
+            "id": 21,
+            "userId": 5,
+            "user": "latifahfauzia",
+            "action": "logout",
+            "object": "user",
+            "detail": "Pengguna logout",
+            "date": "2026-10-27 16:24:37"
+        },
+        {
+            "id": 20,
+            "userId": 5,
+            "user": "latifahfauzia",
+            "action": "diterima",
+            "object": "followup_document",
+            "detail": "Verifikasi Diterima",
+            "date": "2026-10-27 16:22:17"
+        },
+        {
+            "id": 19,
+            "userId": 5,
+            "user": "latifahfauzia",
+            "action": "login",
+            "object": "user",
+            "detail": "Pengguna berhasil login",
+            "date": "2026-10-27 16:15:13"
+        },
+        {
+            "id": 18,
+            "userId": 6,
+            "user": "tiara",
+            "action": "logout",
+            "object": "user",
+            "detail": "Pengguna logout",
+            "date": "2026-10-27 16:14:33"
+        },
+        {
+            "id": 17,
+            "userId": 6,
+            "user": "tiara",
+            "action": "upload",
+            "object": "followup_document",
+            "detail": "Unggah revisi 1 untuk laporan audit",
+            "date": "2026-10-27 15:13:29"
+        },
+        {
+            "id": 16,
+            "userId": 6,
+            "user": "tiara",
+            "action": "login",
+            "object": "user",
+            "detail": "Pengguna berhasil login",
+            "date": "2026-10-27 15:11:47"
+        },
+        {
+            "id": 15,
+            "userId": 6,
+            "user": "tiara",
+            "action": "register",
+            "object": "user",
+            "detail": "Pendaftaran akun Tim ISO baru",
+            "date": "2026-10-27 15:11:36"
+        },
+        {
+            "id": 14,
+            "userId": 5,
+            "user": "latifahfauzia",
+            "action": "logout",
+            "object": "user",
+            "detail": "Pengguna logout",
+            "date": "2026-10-27 15:10:58"
+        },
+        {
+            "id": 13,
+            "userId": 5,
+            "user": "latifahfauzia",
+            "action": "login",
+            "object": "user",
+            "detail": "Pengguna berhasil login",
+            "date": "2026-10-27 15:09:28"
+        },
+        {
+            "id": 12,
+            "userId": 5,
+            "user": "latifahfauzia",
+            "action": "register",
+            "object": "user",
+            "detail": "Pendaftaran akun Tim ISO baru",
+            "date": "2026-10-27 15:09:19"
+        },
+        {
+            "id": 11,
+            "userId": 4,
+            "user": "latifah fauzia",
+            "action": "login",
+            "object": "user",
+            "detail": "Pengguna berhasil login",
+            "date": "2026-10-23 11:27:21"
+        },
+        {
+            "id": 10,
+            "userId": 4,
+            "user": "latifah fauzia",
+            "action": "register",
+            "object": "user",
+            "detail": "Pendaftaran akun Tim ISO baru",
+            "date": "2026-10-23 11:27:06"
+        },
+        {
+            "id": 8,
+            "userId": 1,
+            "user": "Admin Tim SPI",
+            "action": "login",
+            "object": "user",
+            "detail": "Pengguna berhasil login",
+            "date": "2026-10-20 12:54:35"
+        },
+        {
+            "id": 7,
+            "userId": 1,
+            "user": "Admin Tim SPI",
+            "action": "logout",
+            "object": "user",
+            "detail": "Pengguna logout",
+            "date": "2026-10-20 11:51:40"
+        },
+        {
+            "id": 6,
+            "userId": 1,
+            "user": "Admin Tim SPI",
+            "action": "update",
+            "object": "department",
+            "detail": "Mengubah unit kerja",
+            "date": "2026-10-20 11:13:28"
+        },
+        {
+            "id": 5,
+            "userId": 1,
+            "user": "Admin Tim SPI",
+            "action": "update",
+            "object": "audit_archive",
+            "detail": "Memperbarui metadata arsip audit",
+            "date": "2026-10-20 11:13:00"
+        },
+        {
+            "id": 4,
+            "userId": 1,
+            "user": "Admin Tim SPI",
+            "action": "login",
+            "object": "user",
+            "detail": "Pengguna berhasil login",
+            "date": "2026-10-20 11:12:31"
+        },
+        {
+            "id": 3,
+            "userId": 2,
+            "user": "User Tim ISO",
+            "action": "logout",
+            "object": "user",
+            "detail": "Pengguna logout",
+            "date": "2026-10-20 11:10:05"
+        }
+    ]
+}

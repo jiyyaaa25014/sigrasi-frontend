@@ -1,0 +1,67 @@
+#root {
+  min-height: 100vh;
+}
+
+.login-card {
+  text-align: center;
+}
+
+.login-logo {
+  display: block;
+  width: min(112px, 35%);
+  height: auto;
+  margin: 0 auto 18px;
+}
+
+.login-reference-form {
+  margin-top: 22px;
+  text-align: left;
+}
+
+.login-reference-form label {
+  color: #44576a;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.login-reference-form .button-block {
+  width: 100%;
+  min-height: 44px;
+  margin-top: 12px;
+  border: 0;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.auth-link {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: #2843ad;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.auth-link:hover {
+  text-decoration: underline;
+}
+
+.auth-link:disabled {
+  cursor: wait;
+  opacity: .65;
+}
+
+.auth-otp-hint {
+  margin: 0 0 8px;
+  color: #627287;
+  font-size: 13px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.auth-resend {
+  justify-self: center;
+  margin-top: 3px;
+}
