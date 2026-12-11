@@ -10,16 +10,17 @@ export const initialData = {
 }
 
 export const menuGroups = [
-  { title: 'Menu', items: [['dashboard', 'Dashboard', '▦'], ['findings', 'Temuan Audit', '▤'], ['followups', 'Tindak Lanjut', '↻'], ['verification', 'Verifikasi Dokumen', '✓'], ['archives', 'Arsip Dokumen Audit', '▣']] },
+  { title: 'Menu', items: [['dashboard', 'Dashboard', '▦'], ['findings', 'Temuan Audit', '▤'], ['followups', 'Tindak Lanjut', '↻'], ['verification', 'Verifikasi Dokumen', '✓'], ['archives', 'Arsip Dokumen ISO', '▣']] },
   { title: 'Dokumen', items: [['certificates', 'Sertifikat ISO', '◉'], ['reports', 'Laporan dan Rekap', '⌁']] },
   { title: 'Lainnya', items: [['notifications', 'Notifikasi', '♧'], ['activities', 'Riwayat Aktivitas', '◷'], ['users', 'Pengguna', '♙'], ['standards', 'Standar ISO', '◈'], ['departments', 'Unit Kerja', '⌂']] },
 ]
 
 export const pageTitles = {
   dashboard: 'Dashboard', findings: 'Temuan Audit', followups: 'Tindak Lanjut Hasil Temuan', verification: 'Verifikasi Dokumen',
-  archives: 'Arsip Dokumen Audit', certificates: 'Sertifikat ISO', reports: 'Laporan dan Rekap', notifications: 'Notifikasi',
+  archives: 'Arsip Dokumen ISO', certificates: 'Sertifikat ISO', reports: 'Laporan dan Rekap', notifications: 'Notifikasi',
   activities: 'Riwayat Aktivitas', users: 'Pengguna', standards: 'Standar ISO', departments: 'Unit Kerja',
-  'finding-detail': 'Detail Temuan', 'followup-preview': 'Pratinjau Tindak Lanjut', 'archive-folder': 'Folder Arsip',
+  'finding-detail': 'Detail Temuan', 'followup-preview': 'Pratinjau Tindak Lanjut', 'archive-folder': 'Folder Arsip ISO',
+  'archive-standard': 'Folder Klausul ISO', 'archive-clause': 'Dokumen Klausul ISO',
   'certificate-detail': 'Detail Sertifikat',
 }
 

@@ -1,31 +1,174 @@
 %PDF-1.4
+%SIGRASI
 1 0 obj
 << /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
 endobj
 4 0 obj
-<< /Length 123>>
+<< /Length 2582 >>
 stream
-BT /F1 12 Tf 40 70 Td (SIGRASI - DOKUMEN CONTOH) Tj 0 -24 Td (Contoh arsip audit klausul 5.1.3: Budaya Antipenyuapan) Tj ET
+BT
+/F1 9 Tf
+50 790 Td
+12 TL
+/F1 14 Tf
+0 0.32 0.55 rg
+(SIGRASI | ARSIP DOKUMEN ISO) Tj
+T*
+/F1 10 Tf
+0 0.32 0.55 rg
+(DOKUMEN CONTOH - DRAFT, BELUM DISETUJUI) Tj
+T*
+/F1 9 Tf
+0 0 0 rg
+() Tj
+T*
+/F1 10 Tf
+0 0.32 0.55 rg
+(Judul: Budaya Antipenyuapan) Tj
+T*
+/F1 9 Tf
+0 0 0 rg
+(Standar: ISO 37001:2025     Klausul: 5.1.3) Tj
+T*
+/F1 9 Tf
+0 0 0 rg
+(Unit/PIC: Produksi / Tim ISO) Tj
+T*
+/F1 9 Tf
+0 0 0 rg
+(Status: CONTOH UNTUK DEMONSTRASI - bukan dokumen resmi/disahkan) Tj
+T*
+/F1 9 Tf
+0 0 0 rg
+() Tj
+T*
+/F1 10 Tf
+0 0.32 0.55 rg
+(1. TUJUAN DAN CAKUPAN) Tj
+T*
+/F1 9 Tf
+0 0 0 rg
+(Dokumen ini memberi contoh penerapan klausul 5.1.3 pada proses terkait.) Tj
+T*
+/F1 9 Tf
+0 0 0 rg
+(Unit wajib menyesuaikan isi dengan kondisi, risiko, dan aturan organisasi.) Tj
+T*
+/F1 9 Tf
+0 0 0 rg
+() Tj
+T*
+/F1 10 Tf
+0 0.32 0.55 rg
+(2. PANDUAN PELAKSANAAN) Tj
+T*
+/F1 9 Tf
+0 0 0 rg
+(1. Pimpinan menetapkan arah, menyediakan sumber daya, dan meninjau efektivitas sistem.) Tj
+T*
+/F1 9 Tf
+0 0 0 rg
+(2. Dewan/pimpinan mengawasi integritas dan meminta pelaporan risiko secara berkala.) Tj
+T*
+/F1 9 Tf
+0 0 0 rg
+(3. Manajemen mengintegrasikan kendali ke dalam proses operasional dan keputusan bisnis.) Tj
+T*
+/F1 9 Tf
+0 0 0 rg
+(4. Bangun budaya berintegritas melalui teladan, komunikasi, konsultasi, dan perlindungan) Tj
+T*
+/F1 9 Tf
+0 0 0 rg
+(pelapor.) Tj
+T*
+/F1 9 Tf
+0 0 0 rg
+() Tj
+T*
+/F1 10 Tf
+0 0.32 0.55 rg
+(3. BUKTI / REKAMAN YANG DISARANKAN) Tj
+T*
+/F1 9 Tf
+0 0 0 rg
+(- Peta proses atau daftar isu/kebutuhan yang telah ditinjau.) Tj
+T*
+/F1 9 Tf
+0 0 0 rg
+(- Penanggung jawab, tanggal evaluasi, sumber data, dan persetujuan terkait.) Tj
+T*
+/F1 9 Tf
+0 0 0 rg
+(- Bukti komunikasi, pelaksanaan kendali, serta tindak lanjut yang dapat ditelusuri.) Tj
+T*
+/F1 9 Tf
+0 0 0 rg
+() Tj
+T*
+/F1 10 Tf
+0 0.32 0.55 rg
+(4. PEMANTAUAN DAN TINJAUAN) Tj
+T*
+/F1 9 Tf
+0 0 0 rg
+(Pemilik proses memeriksa kelengkapan bukti secara berkala dan mencatat hasil evaluasi.) Tj
+T*
+/F1 9 Tf
+0 0 0 rg
+(Ketidaksesuaian dicatat, diberi penanggung jawab, tenggat, dan verifikasi efektivitas.) Tj
+T*
+/F1 9 Tf
+0 0 0 rg
+(Tanggal tinjau: ____ / ____ / ______     Penanggung jawab: ____________________) Tj
+T*
+/F1 9 Tf
+0 0 0 rg
+() Tj
+T*
+/F1 9 Tf
+0 0 0 rg
+(Catatan: lengkapi data aktual, lakukan pemeriksaan kepatuhan, dan minta persetujuan) Tj
+T*
+/F1 9 Tf
+0 0 0 rg
+(pejabat berwenang sebelum dokumen ini dipakai sebagai dokumen operasional.) Tj
+T*
+/F1 9 Tf
+0 0 0 rg
+() Tj
+T*
+/F1 10 Tf
+0 0.32 0.55 rg
+(CONTOH DUMMY | Tidak menggantikan prosedur, kebijakan, atau rekaman resmi organisasi.) Tj
+T*
+ET
+BT
+/F1 8 Tf
+50 28 Td
+(SIGRASI - DOKUMEN CONTOH | Halaman 1/1) Tj
+ET
 endstream
 endobj
 5 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
 endobj
 xref
 0 6
 0000000000 65535 f 
-0000000009 00000 n 
-0000000058 00000 n 
-0000000115 00000 n 
-0000000241 00000 n 
-0000000414 00000 n 
-trailer << /Size 6 /Root 1 0 R >>
+0000000018 00000 n 
+0000000067 00000 n 
+0000000124 00000 n 
+0000000221 00000 n 
+0000002855 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
 startxref
-484
+2981
 %%EOF
