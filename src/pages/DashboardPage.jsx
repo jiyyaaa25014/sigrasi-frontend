@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef } from 'react'
 import StatusBadge from '../components/StatusBadge.jsx'
+import CompanyAreaMap from '../components/CompanyAreaMap.jsx'
 import api from '../services/api.js'
 
 function makeLocalDashboard(data = {}) {
@@ -12,7 +13,7 @@ function makeLocalDashboard(data = {}) {
     stats: { open: countStatus('Open'), on_progress: countStatus('On Progress'), closed: countStatus('Closed'), overdue: 0 },
     standards: standards.map((standard) => ({ ...standard, total: findings.filter((finding) => finding.standard === standard.code).length })),
     departmentsWithFindings: departments.map((department) => ({ ...department, total: findings.filter((finding) => finding.department === department.name).length })).filter((department) => department.total > 0),
-    recentFindings: [...findings].sort((a, b) => String(b.auditDate).localeCompare(String(a.auditDate))).slice(0, 5).map((finding) => ({ id: finding.id, number: finding.number, status: finding.status, createdAt: finding.auditDate })),
+    recentFindings: [...findings].sort((a, b) => String(b.auditDate).localeCompare(String(a.auditDate))).slice(0, 3).map((finding) => ({ id: finding.id, number: finding.number, status: finding.status, createdAt: finding.auditDate })),
     certificates: certificates.slice(0, 5).map((certificate) => ({ ...certificate, title: certificate.title, standard: certificate.standard, expiryDate: certificate.expiryDate })),
   }
 }
@@ -54,6 +55,7 @@ export default function DashboardPage({ go, user, data }) {
   }, [year])
 
   const { stats, standards, departmentsWithFindings, recentFindings, certificates } = dashboardData
+  const visibleRecentFindings = recentFindings.slice(0, 3)
 
   // Hitung persentase bar progress
   const total = Math.max(stats.open + stats.on_progress + stats.closed, 1)
@@ -72,9 +74,6 @@ export default function DashboardPage({ go, user, data }) {
           <h1 className="page-title">
             Dashboard <span>· SIGRASI {year}</span>
           </h1>
-          <p className="page-subtitle">
-            Ringkasan progres temuan audit, notifikasi, area unit kerja, dan sertifikat ISO.
-          </p>
         </div>
         <div className="dashboard-title-actions">
           {user?.role === 'iso' && (
@@ -182,7 +181,7 @@ export default function DashboardPage({ go, user, data }) {
           </div>
           <div className="notification-summary new">
             <span>＋</span>
-            <strong>{recentFindings.length} Temuan Terbaru</strong>
+            <strong>{visibleRecentFindings.length} Temuan Terbaru</strong>
           </div>
           <div className="notification-list-heading">
             <strong>Temuan terbaru</strong>
@@ -190,7 +189,7 @@ export default function DashboardPage({ go, user, data }) {
               Lihat semua ›
             </button>
           </div>
-          {recentFindings.map((item) => (
+          {visibleRecentFindings.map((item) => (
             <div className="notification-finding" key={item.id}>
               <i />
               <span>
@@ -217,39 +216,12 @@ export default function DashboardPage({ go, user, data }) {
           <div className="section-heading">
             <div>
               <h2>Denah Perusahaan &amp; Temuan di Area</h2>
-              <p className="muted">Ringkasan temuan berdasarkan unit kerja</p>
             </div>
             <button className="text-button" onClick={() => go('findings')}>
               Buka rekap →
             </button>
           </div>
-          <div className="area-overview">
-            <div className="area-visual" aria-label="Diagram area unit kerja; bukan peta geografis">
-              <div className="area-visual-title">
-                AREA UNIT KERJA <span>{year}</span>
-              </div>
-              <div className="area-zones">
-                {departmentsWithFindings.map((department, index) => (
-                  <div className={`area-zone zone-${index % 6}`} key={department.id}>
-                    <span className="area-marker">{index + 1}</span>
-                    <strong>{department.name}</strong>
-                    <small>{department.total} temuan</small>
-                  </div>
-                ))}
-              </div>
-              <div className="area-map-caption">Pilih unit untuk melihat temuan terkait</div>
-            </div>
-            <div className="area-legend">
-              <div className="area-legend-title">TEMUAN PER UNIT</div>
-              {departmentsWithFindings.map((department, index) => (
-                <div key={department.id}>
-                  <i className={`legend-dot zone-${index % 6}`} />
-                  <span>{department.name}</span>
-                  <strong>{department.total}</strong>
-                </div>
-              ))}
-            </div>
-          </div>
+          <CompanyAreaMap findings={data.findings || []} year={year} />
         </article>
 
         {/* Widget 5: Sertifikat ISO */}
@@ -270,6 +242,18 @@ export default function DashboardPage({ go, user, data }) {
               <time>{item.expiryDate || '—'}</time>
             </div>
           ))}
+          <section className="company-map-units">
+            <div className="section-heading"><h2>Ringkasan Temuan per Unit Kerja</h2></div>
+            <div className="area-legend">
+              {departmentsWithFindings.map((department, index) => (
+                <button type="button" key={department.id} onClick={() => go('findings', { department: department.name })}>
+                  <i className={`legend-dot zone-${index % 6}`} />
+                  <span>{department.name}</span><strong>{department.total}</strong>
+                </button>
+              ))}
+              {!departmentsWithFindings.length && <p className="muted">Belum ada temuan pada tahun ini.</p>}
+            </div>
+          </section>
         </article>
       </section>
     </>
