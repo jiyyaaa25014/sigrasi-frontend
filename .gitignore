@@ -17,7 +17,6 @@ lerna-debug.log*
 # Environment and secrets
 .env
 .env.*
-!.env.example
 
 # Editor directories and operating system files
 .vscode/*
