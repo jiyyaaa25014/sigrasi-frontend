@@ -1,5 +1,4 @@
 import { useState, useEffect, useRef } from 'react'
-import StatusBadge from '../components/StatusBadge.jsx'
 import CompanyAreaMap from '../components/CompanyAreaMap.jsx'
 import api from '../services/api.js'
 
@@ -9,8 +8,15 @@ function makeLocalDashboard(data = {}) {
   const departments = data.departments || []
   const certificates = data.certificates || []
   const countStatus = (status) => findings.filter((finding) => finding.status === status).length
+  const today = new Date().toLocaleDateString('sv-SE', { timeZone: 'Asia/Jakarta' })
+  const overdueFindings = findings.filter((finding) => {
+    const deadline = finding.dueDateRevision || finding.dueDate
+    const submitted = ['Menunggu Verifikasi', 'Approved', 'Diterima', 'Verified'].includes(finding.followupStatus)
+    return finding.status !== 'Closed' && !submitted && deadline && deadline.slice(0, 10) < today
+  }).map((finding) => ({ ...finding, dueDate: finding.dueDateRevision || finding.dueDate }))
   return {
-    stats: { open: countStatus('Open'), on_progress: countStatus('On Progress'), closed: countStatus('Closed'), overdue: 0 },
+    stats: { open: countStatus('Open'), on_progress: countStatus('On Progress'), closed: countStatus('Closed'), overdue: overdueFindings.length },
+    overdueFindings: overdueFindings.slice(0, 3),
     standards: standards.map((standard) => ({ ...standard, total: findings.filter((finding) => finding.standard === standard.code).length })),
     departmentsWithFindings: departments.map((department) => ({ ...department, total: findings.filter((finding) => finding.department === department.name).length })).filter((department) => department.total > 0),
     recentFindings: [...findings].sort((a, b) => String(b.auditDate).localeCompare(String(a.auditDate))).slice(0, 3).map((finding) => ({ id: finding.id, number: finding.number, status: finding.status, createdAt: finding.auditDate })),
@@ -54,8 +60,7 @@ export default function DashboardPage({ go, user, data }) {
     return () => { active = false }
   }, [year])
 
-  const { stats, standards, departmentsWithFindings, recentFindings, certificates } = dashboardData
-  const visibleRecentFindings = recentFindings.slice(0, 3)
+  const { stats, standards, departmentsWithFindings, overdueFindings = [], certificates } = dashboardData
 
   // Hitung persentase bar progress
   const total = Math.max(stats.open + stats.on_progress + stats.closed, 1)
@@ -144,10 +149,10 @@ export default function DashboardPage({ go, user, data }) {
           </button>
         </article>
 
-        {/* Widget 2: Temuan Audit per Bagian */}
+        {/* Widget 2: Temuan Audit per Standar ISO */}
         <article className="panel dashboard-widget standards-widget">
           <div className="section-heading">
-            <h2>Temuan Audit per Bagian</h2>
+            <h2>Temuan Audit per Standar ISO</h2>
             <button className="text-button" onClick={() => go('reports')}>
               Laporan →
             </button>
@@ -175,28 +180,25 @@ export default function DashboardPage({ go, user, data }) {
               Lihat semua →
             </button>
           </div>
-          <div className="notification-summary overdue">
+          <button type="button" className="notification-summary overdue" onClick={() => go('findings', { status: 'Overdue' })}>
             <span>◷</span>
-            <strong>{stats.overdue} Overdue Findings</strong>
-          </div>
-          <div className="notification-summary new">
-            <span>＋</span>
-            <strong>{visibleRecentFindings.length} Temuan Terbaru</strong>
-          </div>
+            <strong>{stats.overdue} Temuan Lewat Due Date</strong>
+          </button>
           <div className="notification-list-heading">
-            <strong>Temuan terbaru</strong>
-            <button className="text-button" onClick={() => go('findings')}>
+            <strong>Belum ditindaklanjuti</strong>
+            <button className="text-button" onClick={() => go('findings', { status: 'Overdue' })}>
               Lihat semua ›
             </button>
           </div>
-          {visibleRecentFindings.map((item) => (
-            <div className="notification-finding" key={item.id}>
+          {!overdueFindings.length && <p className="muted">Tidak ada temuan lewat due date yang menunggu tindak lanjut.</p>}
+          {overdueFindings.map((item) => (
+            <button type="button" className="notification-finding dashboard-overdue-item" key={item.id} onClick={() => go('findings', { search: item.number })}>
               <i />
               <span>
                 <strong>{item.number}</strong>
-                <small>
-                  {item.createdAt
-                    ? new Date(`${item.createdAt.slice(0, 10)}T00:00:00`).toLocaleDateString('id-ID', {
+                <small>{item.department || 'Unit kerja'}</small>
+                <small>Due date: {item.dueDate
+                    ? new Date(`${item.dueDate.slice(0, 10)}T00:00:00`).toLocaleDateString('id-ID', {
                         day: '2-digit',
                         month: 'short',
                         year: 'numeric',
@@ -204,8 +206,8 @@ export default function DashboardPage({ go, user, data }) {
                     : '-'}
                 </small>
               </span>
-              <StatusBadge>{item.status}</StatusBadge>
-            </div>
+              <span className="late-badge">Telat</span>
+            </button>
           ))}
         </article>
       </section>

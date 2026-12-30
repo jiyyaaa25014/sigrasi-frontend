@@ -85,10 +85,10 @@ export default function AuthPage({ onLogin }) {
           </header>
           {error && <p className="auth-note login-alert" role="alert"><span aria-hidden="true">!</span>{error}</p>}
           <form className="login-reference-form" onSubmit={submit}>
-            <label className="login-field-label" htmlFor="username">Email atau Username</label>
+            <label className="login-field-label" htmlFor="username">Username</label>
             <span className="login-input">
               <FieldIcon type="user" />
-              <input id="username" name="username" type="text" placeholder="nama@tirtaasastadepok.co.id" autoComplete="username" value={username} onChange={(event) => setUsername(event.target.value)} required />
+              <input id="username" name="username" type="text" placeholder="Masukkan username" autoComplete="username" value={username} onChange={(event) => setUsername(event.target.value)} required />
             </span>
             <label className="login-field-label" htmlFor="password">Kata Sandi</label>
             <span className="login-input password-input">

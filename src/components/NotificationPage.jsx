@@ -58,7 +58,7 @@ export default function NotificationPage({ notifications, onOpen, onReadAll, onD
         const kind = notificationKind(row)
         return <div className="notice-row" key={row.id}><button type="button" className={`notice-card ${row.read ? 'is-read' : 'is-unread'}`} aria-label={`${row.read ? 'Sudah dibaca' : 'Belum dibaca'}: ${row.title}. ${row.detail}`} onClick={() => onOpen(row)}>
           <span className={`notice-icon ${kind}`}><MenuIcon name={kind === 'success' ? 'verification' : kind === 'attention' ? 'activities' : row.subjectType === 'finding' ? 'findings' : 'archives'} /></span>
-          <span className="notice-body"><strong>{row.title}</strong><span>{row.detail}</span></span>
+          <span className="notice-body"><strong>{row.detail?.startsWith('[TERLAMBAT]') && <span className="late-badge">Terlambat</span>} {row.title}</strong><span>{String(row.detail || '').replace(/^\[TERLAMBAT\]\s*/, '')}</span></span>
           <span className="notice-meta"><time dateTime={row.date}>{notificationTime(row.date, now)}</time></span>
         </button><button className="notice-delete" type="button" title="Hapus notifikasi" aria-label={`Hapus notifikasi: ${row.title}`} disabled={deleting !== null} onClick={() => deleteNotice(row)}><MenuIcon name="trash" /></button></div>
       })}</div></section>
